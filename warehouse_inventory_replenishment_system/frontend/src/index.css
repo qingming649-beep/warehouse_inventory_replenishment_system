@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+  background-color: #f5f5f5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.urgency-critical {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+.urgency-high {
+  color: #fa8c16;
+  font-weight: bold;
+}
+
+.urgency-medium {
+  color: #faad14;
+}
+
+.urgency-low {
+  color: #52c41a;
+}
+
+.status-pending {
+  color: #faad14;
+}
+
+.status-confirmed {
+  color: #1890ff;
+}
+
+.status-in_transit {
+  color: #722ed1;
+}
+
+.status-delivered {
+  color: #52c41a;
+}
+
+.status-cancelled {
+  color: #ff4d4f;
+}
+
+.inventory-low {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+.inventory-normal {
+  color: #52c41a;
+}
+
+.dashboard-stat-card {
+  text-align: center;
+}
+
+.dashboard-stat-card .ant-statistic-title {
+  font-size: 14px;
+  color: #666;
+}
+
+.dashboard-stat-card .ant-statistic-content {
+  font-size: 28px;
+  font-weight: bold;
+}
